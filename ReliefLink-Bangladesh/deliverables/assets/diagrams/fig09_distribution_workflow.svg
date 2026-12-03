@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="210" viewBox="0 0 900 210">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#477C78"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#5A6572"/>
+    </marker>
+    <marker id="arrow-crit" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C85D5D"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="900" height="210" fill="#FFFFFF"/>
+  <rect x="25" y="24" width="195" height="56" rx="8" fill="#FFFFFF" stroke="#CBD3DC" stroke-width="1.4"/><text x="122.5" y="47.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#202A35">1. Review Peak Request</text><text x="122.5" y="65.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">peekMax() &amp; expectedRemaining</text>
+  <line x1="220" y1="52" x2="255" y2="52" stroke="#477C78" stroke-width="1.6"/><polygon points="255.0,52.0 248.2,55.3 248.2,48.7" fill="#477C78"/>
+  <rect x="257" y="24" width="195" height="56" rx="8" fill="#FFFFFF" stroke="#CBD3DC" stroke-width="1.4"/><text x="354.5" y="47.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#202A35">2. Confirmation Modal</text><text x="354.5" y="65.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">Admin verifies distribution point</text>
+  <line x1="452" y1="52" x2="487" y2="52" stroke="#477C78" stroke-width="1.6"/><polygon points="487.0,52.0 480.2,55.3 480.2,48.7" fill="#477C78"/>
+  <rect x="489" y="24" width="215" height="56" rx="8" fill="#EDF4F2" stroke="#B8D4CE" stroke-width="1.4"/><text x="596.5" y="47.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#477C78">3. processNextRequest()</text><text x="596.5" y="65.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">synchronized + removeMax()</text>
+  <line x1="704" y1="52" x2="740" y2="52" stroke="#477C78" stroke-width="1.6"/><polygon points="740.0,52.0 733.2,55.3 733.2,48.7" fill="#477C78"/>
+  <rect x="742" y="24" width="134" height="56" rx="8" fill="#FEF6F0" stroke="#D88956" stroke-width="1.4"/><text x="809.0" y="47.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#202A35">4. Check Stock</text><text x="809.0" y="65.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">checkAvailability()</text>
+  <line x1="809" y1="80" x2="809" y2="126" stroke="#477C78" stroke-width="1.6"/><polygon points="809.0,126.0 805.7,119.2 812.3,119.2" fill="#477C78"/>
+  <rect x="510" y="128" width="366" height="56" rx="8" fill="#F1F7F4" stroke="#54866D" stroke-width="1.4"/><text x="693.0" y="151.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#202A35">5a. Sufficient Stock -&gt; Atomic Success</text><text x="693.0" y="169.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">deductStock() -&gt; append(DIST-XXXX) -&gt; saveAll()</text>
+  <line x1="742" y1="66" x2="440" y2="148" stroke="#C85D5D" stroke-width="1.6"/><polygon points="440.0,148.0 445.7,143.1 447.4,149.4" fill="#C85D5D"/>
+  <rect x="25" y="128" width="415" height="56" rx="8" fill="#FDF4F4" stroke="#C85D5D" stroke-width="1.4"/><text x="232.5" y="151.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#202A35">5b. Insufficient Stock -&gt; Safe Rollback</text><text x="232.5" y="169.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">0 deduction, 0 history; heap.insert(req) preserves Seq #</text>
+</svg>

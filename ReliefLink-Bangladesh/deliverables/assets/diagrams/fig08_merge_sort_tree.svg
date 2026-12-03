@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="395" viewBox="0 0 900 395">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#477C78"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#5A6572"/>
+    </marker>
+    <marker id="arrow-crit" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C85D5D"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="900" height="395" fill="#FFFFFF"/>
+  <text x="450" y="24" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#202A35">MergeSort.sortHistoryByPopulation() — Divide &amp; Stable Merge Trace (Demo + QA Example)</text>
+  <rect x="240" y="40" width="420" height="42" rx="8" fill="#F7F8FA" stroke="#CBD3DC" stroke-width="1.4"/><text x="450.0" y="65.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#202A35">Snapshot: [6,200 (D1),  9,400 (D2),  14,800 (D3),  4,100 (QA)]</text>
+  <line x1="360" y1="82" x2="230" y2="114" stroke="#5A6572" stroke-width="1.6"/><polygon points="230.0,114.0 235.8,109.2 237.3,115.6" fill="#5A6572"/>
+  <line x1="540" y1="82" x2="670" y2="114" stroke="#5A6572" stroke-width="1.6"/><polygon points="670.0,114.0 662.7,115.6 664.2,109.2" fill="#5A6572"/>
+  <rect x="95" y="116" width="270" height="40" rx="8" fill="#FFFFFF" stroke="#CBD3DC" stroke-width="1.4"/><text x="230.0" y="140.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#202A35">Left: [6,200,  9,400]</text>
+  <rect x="535" y="116" width="270" height="40" rx="8" fill="#FFFFFF" stroke="#CBD3DC" stroke-width="1.4"/><text x="670.0" y="140.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#202A35">Right: [14,800,  4,100]</text>
+  <line x1="170" y1="156" x2="110" y2="186" stroke="#5A6572" stroke-width="1.6"/><polygon points="110.0,186.0 114.6,180.1 117.5,185.9" fill="#5A6572"/>
+  <line x1="290" y1="156" x2="350" y2="186" stroke="#5A6572" stroke-width="1.6"/><polygon points="350.0,186.0 342.5,185.9 345.4,180.1" fill="#5A6572"/>
+  <line x1="610" y1="156" x2="550" y2="186" stroke="#5A6572" stroke-width="1.6"/><polygon points="550.0,186.0 554.6,180.1 557.5,185.9" fill="#5A6572"/>
+  <line x1="730" y1="156" x2="790" y2="186" stroke="#5A6572" stroke-width="1.6"/><polygon points="790.0,186.0 782.5,185.9 785.4,180.1" fill="#5A6572"/>
+  <rect x="40" y="188" width="140" height="36" rx="8" fill="#EDF4F2" stroke="#B8D4CE" stroke-width="1.4"/><text x="110.0" y="210.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#477C78">[6,200]</text>
+  <rect x="280" y="188" width="140" height="36" rx="8" fill="#EDF4F2" stroke="#B8D4CE" stroke-width="1.4"/><text x="350.0" y="210.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#477C78">[9,400]</text>
+  <rect x="480" y="188" width="140" height="36" rx="8" fill="#EDF4F2" stroke="#B8D4CE" stroke-width="1.4"/><text x="550.0" y="210.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#477C78">[14,800]</text>
+  <rect x="720" y="188" width="140" height="36" rx="8" fill="#EDF4F2" stroke="#B8D4CE" stroke-width="1.4"/><text x="790.0" y="210.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#477C78">[4,100]</text>
+  <line x1="110" y1="224" x2="175" y2="256" stroke="#477C78" stroke-width="1.6"/><polygon points="175.0,256.0 167.5,255.9 170.4,250.1" fill="#477C78"/>
+  <line x1="350" y1="224" x2="285" y2="256" stroke="#477C78" stroke-width="1.6"/><polygon points="285.0,256.0 289.6,250.1 292.5,255.9" fill="#477C78"/>
+  <line x1="550" y1="224" x2="615" y2="256" stroke="#477C78" stroke-width="1.6"/><polygon points="615.0,256.0 607.5,255.9 610.4,250.1" fill="#477C78"/>
+  <line x1="790" y1="224" x2="725" y2="256" stroke="#477C78" stroke-width="1.6"/><polygon points="725.0,256.0 729.6,250.1 732.5,255.9" fill="#477C78"/>
+  <rect x="95" y="258" width="270" height="40" rx="8" fill="#F1F7F4" stroke="#54866D" stroke-width="1.4"/><text x="230.0" y="282.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#202A35">Merged: [6,200,  9,400]</text>
+  <rect x="535" y="258" width="270" height="40" rx="8" fill="#F1F7F4" stroke="#54866D" stroke-width="1.4"/><text x="670.0" y="282.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#202A35">Merged: [4,100,  14,800]</text>
+  <line x1="230" y1="298" x2="360" y2="330" stroke="#477C78" stroke-width="1.6"/><polygon points="360.0,330.0 352.7,331.6 354.2,325.2" fill="#477C78"/>
+  <line x1="670" y1="298" x2="540" y2="330" stroke="#477C78" stroke-width="1.6"/><polygon points="540.0,330.0 545.8,325.2 547.3,331.6" fill="#477C78"/>
+  <rect x="220" y="332" width="460" height="44" rx="8" fill="#EDF4F2" stroke="#B8D4CE" stroke-width="1.4"/><text x="450.0" y="349.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#477C78">Final Sorted Output: [4,100,  6,200,  9,400,  14,800]</text><text x="450.0" y="367.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">O(n log n) time, O(n) temp[] space, stable (&lt;= / &gt;=)</text>
+</svg>

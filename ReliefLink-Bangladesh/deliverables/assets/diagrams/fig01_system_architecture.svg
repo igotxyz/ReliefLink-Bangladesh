@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="580" viewBox="0 0 900 580">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#477C78"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#5A6572"/>
+    </marker>
+    <marker id="arrow-crit" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C85D5D"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="900" height="580" fill="#FFFFFF"/>
+  <rect x="240" y="20" width="420" height="56" rx="8" fill="#F7F8FA" stroke="#CBD3DC" stroke-width="1.4"/><text x="450.0" y="43.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#202A35">Web Browser Client</text><text x="450.0" y="61.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">HTML5 + CSS3 (styles.css) + Vanilla JS (app.js)</text>
+  <line x1="450" y1="76" x2="450" y2="108" stroke="#477C78" stroke-width="1.6"/><polygon points="450.0,108.0 446.7,101.2 453.3,101.2" fill="#477C78"/>
+  <text x="462" y="96" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#5A6572">HTTP (127.0.0.1:8080, UTF-8, POST/Redirect/GET)</text>
+  <rect x="150" y="110" width="600" height="62" rx="8" fill="#EDF4F2" stroke="#B8D4CE" stroke-width="1.4"/><text x="450.0" y="136.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#477C78">ReliefManagementServer (com.sun.net.httpserver.HttpServer)</text><text x="450.0" y="154.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">10 GET Routes  |  10 POST Actions  |  256 KB Body Guard  |  Static /public/*</text>
+  <line x1="310" y1="172" x2="220" y2="208" stroke="#477C78" stroke-width="1.6"/><polygon points="220.0,208.0 225.1,202.5 227.5,208.5" fill="#477C78"/>
+  <line x1="590" y1="172" x2="680" y2="208" stroke="#477C78" stroke-width="1.6"/><polygon points="680.0,208.0 672.5,208.5 674.9,202.5" fill="#477C78"/>
+  <rect x="70" y="210" width="290" height="60" rx="8" fill="#FFFFFF" stroke="#CBD3DC" stroke-width="1.4"/><text x="215.0" y="235.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#202A35">HtmlRenderer</text><text x="215.0" y="253.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">Escaped UTF-8 Bilingual HTML (EN / বাংলা)</text>
+  <rect x="460" y="210" width="360" height="60" rx="8" fill="#EDF4F2" stroke="#B8D4CE" stroke-width="1.4"/><text x="640.0" y="235.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#477C78">ReliefManagementService (synchronized)</text><text x="640.0" y="253.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">Validation, Atomic Dispatch, Demo Loader</text>
+  <line x1="460" y1="240" x2="362" y2="240" stroke="#5A6572" stroke-width="1.6"/><polygon points="362.0,240.0 368.8,236.7 368.8,243.3" fill="#5A6572"/>
+  <line x1="540" y1="270" x2="170" y2="314" stroke="#477C78" stroke-width="1.6"/><polygon points="170.0,314.0 176.3,310.0 177.1,316.4" fill="#477C78"/>
+  <line x1="640" y1="270" x2="450" y2="314" stroke="#477C78" stroke-width="1.6"/><polygon points="450.0,314.0 455.8,309.3 457.3,315.7" fill="#477C78"/>
+  <line x1="740" y1="270" x2="730" y2="314" stroke="#477C78" stroke-width="1.6"/><polygon points="730.0,314.0 728.3,306.7 734.7,308.1" fill="#477C78"/>
+  <rect x="40" y="316" width="250" height="64" rx="8" fill="#FFFFFF" stroke="#477C78" stroke-width="1.4"/><text x="165.0" y="343.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#202A35">ReliefRequestMaxHeap</text><text x="165.0" y="361.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">Binary Max-Heap (Urgency + FIFO Seq)</text>
+  <rect x="325" y="316" width="250" height="64" rx="8" fill="#FFFFFF" stroke="#477C78" stroke-width="1.4"/><text x="450.0" y="343.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#202A35">DistributionHistory</text><text x="450.0" y="361.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">Singly Linked List (head, tail, O(1) append)</text>
+  <rect x="610" y="316" width="250" height="64" rx="8" fill="#FFFFFF" stroke="#477C78" stroke-width="1.4"/><text x="735.0" y="343.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#202A35">ReliefInventory</text><text x="735.0" y="361.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">Fixed SupplyItem[100] Array</text>
+  <line x1="165" y1="380" x2="260" y2="418" stroke="#5A6572" stroke-width="1.6"/><polygon points="260.0,418.0 252.5,418.5 254.9,412.5" fill="#5A6572"/>
+  <line x1="450" y1="380" x2="310" y2="418" stroke="#5A6572" stroke-width="1.6"/><polygon points="310.0,418.0 315.7,413.1 317.4,419.4" fill="#5A6572"/>
+  <line x1="450" y1="380" x2="620" y2="418" stroke="#5A6572" stroke-width="1.6"/><polygon points="620.0,418.0 612.7,419.7 614.1,413.3" fill="#5A6572"/>
+  <rect x="120" y="420" width="320" height="56" rx="8" fill="#F7F8FA" stroke="#CBD3DC" stroke-width="1.4"/><text x="280.0" y="443.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#202A35">LinearSearch (O(n))</text><text x="280.0" y="461.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">Pending Heap + History Linked List Scan</text>
+  <rect x="480" y="420" width="320" height="56" rx="8" fill="#F7F8FA" stroke="#CBD3DC" stroke-width="1.4"/><text x="640.0" y="443.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#202A35">MergeSort (O(n log n))</text><text x="640.0" y="461.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">Stable Sort on Affected Population</text>
+  <polyline points="40,348 22,348 22,532 58,532" fill="none" stroke="#477C78" stroke-width="1.6" stroke-dasharray="5,4"/><polygon points="58.0,532.0 51.2,535.3 51.2,528.7" fill="#477C78"/>
+  <line x1="450" y1="380" x2="450" y2="504" stroke="#477C78" stroke-width="1.6" stroke-dasharray="5,4"/><polygon points="450.0,504.0 446.7,497.2 453.3,497.2" fill="#477C78"/>
+  <polyline points="860,348 878,348 878,532 842,532" fill="none" stroke="#477C78" stroke-width="1.6" stroke-dasharray="5,4"/><polygon points="842.0,532.0 848.8,528.7 848.8,535.3" fill="#477C78"/>
+  <rect x="60" y="506" width="780" height="54" rx="8" fill="#F1F7F4" stroke="#54866D" stroke-width="1.4"/><text x="450.0" y="528.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#202A35">DataStore (UTF-8 Base64 Atomic File Persistence)</text><text x="450.0" y="546.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">pending-requests.dat  |  inventory.dat  |  distribution-history.dat  |  metadata.dat</text>
+</svg>

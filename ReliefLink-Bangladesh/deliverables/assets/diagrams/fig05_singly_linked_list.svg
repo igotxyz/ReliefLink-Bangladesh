@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="185" viewBox="0 0 900 185">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#477C78"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#5A6572"/>
+    </marker>
+    <marker id="arrow-crit" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C85D5D"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="900" height="185" fill="#FFFFFF"/>
+  <rect x="30" y="35" width="86" height="38" rx="6" fill="#EDF4F2" stroke="#B8D4CE" stroke-width="1.4"/><text x="73.0" y="58.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#477C78">head</text>
+  <line x1="116" y1="54" x2="152" y2="54" stroke="#477C78" stroke-width="1.6"/><polygon points="152.0,54.0 145.2,57.3 145.2,50.7" fill="#477C78"/>
+  <rect x="154" y="25" width="185" height="62" rx="8" fill="#FFFFFF" stroke="#477C78" stroke-width="1.4"/>
+  <line x1="304" y1="25" x2="304" y2="87" stroke="#CBD3DC" stroke-width="1.2"/>
+  <text x="229" y="49" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#202A35">DIST-0001 (Chauhali)</text>
+  <text x="229" y="68" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#5A6572">Pop: 6,200 | Dry Food</text>
+  <text x="321" y="60" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="10.5" fill="#477C78">next</text>
+  <line x1="339" y1="54" x2="376" y2="54" stroke="#477C78" stroke-width="1.6"/><polygon points="376.0,54.0 369.2,57.3 369.2,50.7" fill="#477C78"/>
+  <rect x="378" y="25" width="185" height="62" rx="8" fill="#FFFFFF" stroke="#477C78" stroke-width="1.4"/>
+  <line x1="528" y1="25" x2="528" y2="87" stroke="#CBD3DC" stroke-width="1.2"/>
+  <text x="453" y="49" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#202A35">DIST-0002 (Tahirpur)</text>
+  <text x="453" y="68" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#5A6572">Pop: 9,400 | Rice</text>
+  <text x="545" y="60" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="10.5" fill="#477C78">next</text>
+  <line x1="563" y1="54" x2="600" y2="54" stroke="#477C78" stroke-width="1.6"/><polygon points="600.0,54.0 593.2,57.3 593.2,50.7" fill="#477C78"/>
+  <rect x="602" y="25" width="195" height="62" rx="8" fill="#FFFFFF" stroke="#477C78" stroke-width="1.4"/>
+  <line x1="762" y1="25" x2="762" y2="87" stroke="#CBD3DC" stroke-width="1.2"/>
+  <text x="682" y="49" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#202A35">DIST-0003 (Shyamnagar)</text>
+  <text x="682" y="68" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.5" fill="#5A6572">Pop: 14,800 | Hygiene</text>
+  <text x="779" y="60" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="10.5" fill="#477C78">next</text>
+  <line x1="797" y1="54" x2="832" y2="54" stroke="#5A6572" stroke-width="1.6"/><polygon points="832.0,54.0 825.2,57.3 825.2,50.7" fill="#5A6572"/>
+  <text x="860" y="59" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="12" font-weight="600" fill="#5A6572">null</text>
+  <rect x="646" y="128" width="108" height="38" rx="6" fill="#EDF4F2" stroke="#B8D4CE" stroke-width="1.4"/><text x="700.0" y="151.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" fill="#477C78">tail (O(1))</text>
+  <line x1="700" y1="128" x2="700" y2="89" stroke="#477C78" stroke-width="1.6"/><polygon points="700.0,89.0 703.3,95.8 696.7,95.8" fill="#477C78"/>
+  <text x="40" y="152" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#5A6572">size = 3  |  append() updates tail.next and tail in O(1)  |  toArray() traverses head -> tail in O(n)</text>
+</svg>

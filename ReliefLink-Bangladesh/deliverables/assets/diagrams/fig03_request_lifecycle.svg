@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#477C78"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#5A6572"/>
+    </marker>
+    <marker id="arrow-crit" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C85D5D"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="900" height="320" fill="#FFFFFF"/>
+  <rect x="30" y="30" width="185" height="56" rx="8" fill="#F7F8FA" stroke="#CBD3DC" stroke-width="1.4"/><text x="122.5" y="53.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#202A35">1. Register Area</text><text x="122.5" y="71.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">New AREA-XXX or Existing ID</text>
+  <line x1="215" y1="58" x2="252" y2="58" stroke="#477C78" stroke-width="1.6"/><polygon points="252.0,58.0 245.2,61.3 245.2,54.7" fill="#477C78"/>
+  <rect x="254" y="30" width="195" height="56" rx="8" fill="#FFFFFF" stroke="#CBD3DC" stroke-width="1.4"/><text x="351.5" y="53.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#202A35">2. Create Request</text><text x="351.5" y="71.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">Assign Urgency (1-5) + Seq</text>
+  <line x1="449" y1="58" x2="486" y2="58" stroke="#477C78" stroke-width="1.6"/><polygon points="486.0,58.0 479.2,61.3 479.2,54.7" fill="#477C78"/>
+  <rect x="488" y="30" width="195" height="56" rx="8" fill="#EDF4F2" stroke="#B8D4CE" stroke-width="1.4"/><text x="585.5" y="53.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#477C78">3. Max-Heap Insert</text><text x="585.5" y="71.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">heapifyUp() -&gt; O(log n)</text>
+  <line x1="683" y1="58" x2="720" y2="58" stroke="#477C78" stroke-width="1.6"/><polygon points="720.0,58.0 713.2,61.3 713.2,54.7" fill="#477C78"/>
+  <rect x="722" y="30" width="150" height="56" rx="8" fill="#FFFFFF" stroke="#477C78" stroke-width="1.4"/><text x="797.0" y="53.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#202A35">4. Peek Root</text><text x="797.0" y="71.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">peekMax() -&gt; O(1)</text>
+  <line x1="797" y1="86" x2="797" y2="134" stroke="#477C78" stroke-width="1.6"/><polygon points="797.0,134.0 793.7,127.2 800.3,127.2" fill="#477C78"/>
+  <rect x="675" y="136" width="197" height="56" rx="8" fill="#FEF6F0" stroke="#D88956" stroke-width="1.4"/><text x="773.5" y="159.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#202A35">5. Stock Check</text><text x="773.5" y="177.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">available &gt;= requested ?</text>
+  <line x1="675" y1="164" x2="515" y2="164" stroke="#54866D" stroke-width="1.6"/><polygon points="515.0,164.0 521.8,160.7 521.8,167.3" fill="#54866D"/>
+  <text x="595" y="155" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#54866D">Sufficient</text>
+  <rect x="280" y="136" width="233" height="56" rx="8" fill="#F1F7F4" stroke="#54866D" stroke-width="1.4"/><text x="396.5" y="159.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#202A35">6a. Deduct &amp; Append</text><text x="396.5" y="177.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">deductStock() + O(1) append()</text>
+  <line x1="280" y1="164" x2="215" y2="164" stroke="#54866D" stroke-width="1.6"/><polygon points="215.0,164.0 221.8,160.7 221.8,167.3" fill="#54866D"/>
+  <rect x="30" y="136" width="183" height="56" rx="8" fill="#F1F7F4" stroke="#54866D" stroke-width="1.4"/><text x="121.5" y="159.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#202A35">7a. Completed</text><text x="121.5" y="177.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">Persisted in .dat files</text>
+  <line x1="797" y1="192" x2="797" y2="240" stroke="#C85D5D" stroke-width="1.6"/><polygon points="797.0,240.0 793.7,233.2 800.3,233.2" fill="#C85D5D"/>
+  <text x="842" y="220" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#C85D5D">Shortage</text>
+  <rect x="520" y="242" width="352" height="56" rx="8" fill="#FDF4F4" stroke="#C85D5D" stroke-width="1.4"/><text x="696.0" y="265.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#202A35">6b. Zero Deduction &amp; Reinsert Request</text><text x="696.0" y="283.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">Restored to Max-Heap with original arrivalSequence</text>
+  <line x1="520" y1="270" x2="462" y2="270" stroke="#477C78" stroke-width="1.6" stroke-dasharray="5,4"/><polygon points="462.0,270.0 468.8,266.7 468.8,273.3" fill="#477C78"/>
+  <rect x="220" y="242" width="240" height="56" rx="8" fill="#FFFFFF" stroke="#CBD3DC" stroke-width="1.4"/><text x="340.0" y="265.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#202A35">Replenish Stock &amp; Retry</text><text x="340.0" y="283.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">replenishStock() -&gt; Re-check</text>
+  <polyline points="340,242 340,214 740,214 740,194" fill="none" stroke="#477C78" stroke-width="1.6" stroke-dasharray="5,4"/><polygon points="740.0,194.0 743.3,200.8 736.7,200.8" fill="#477C78"/>
+</svg>

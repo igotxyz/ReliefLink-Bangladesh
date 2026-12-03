@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="455" viewBox="0 0 900 455">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#477C78"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#5A6572"/>
+    </marker>
+    <marker id="arrow-crit" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C85D5D"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="900" height="455" fill="#FFFFFF"/>
+  <rect x="280" y="20" width="340" height="52" rx="8" fill="#EDF4F2" stroke="#B8D4CE" stroke-width="1.4"/><text x="450.0" y="41.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#477C78">Division (8 Divisions of Bangladesh)</text><text x="450.0" y="59.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">Dhaka, Chattogram, Rajshahi, Khulna, Barishal, Sylhet, Rangpur, Mymensingh</text>
+  <line x1="450" y1="72" x2="450" y2="102" stroke="#477C78" stroke-width="1.6"/><polygon points="450.0,102.0 446.7,95.2 453.3,95.2" fill="#477C78"/>
+  <rect x="280" y="104" width="340" height="50" rx="8" fill="#FFFFFF" stroke="#CBD3DC" stroke-width="1.4"/><text x="450.0" y="124.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#202A35">District (Zila)</text><text x="450.0" y="142.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">e.g., Satkhira, Sunamganj, Sirajganj, Rajshahi  [DDMC]</text>
+  <line x1="450" y1="154" x2="450" y2="184" stroke="#477C78" stroke-width="1.6"/><polygon points="450.0,184.0 446.7,177.2 453.3,177.2" fill="#477C78"/>
+  <rect x="280" y="186" width="340" height="50" rx="8" fill="#FFFFFF" stroke="#CBD3DC" stroke-width="1.4"/><text x="450.0" y="206.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#202A35">Upazila</text><text x="450.0" y="224.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">e.g., Shyamnagar, Tahirpur, Chauhali, Godagari  [UZDMC]</text>
+  <line x1="360" y1="236" x2="170" y2="276" stroke="#477C78" stroke-width="1.6"/><polygon points="170.0,276.0 175.9,271.4 177.3,277.8" fill="#477C78"/>
+  <line x1="450" y1="236" x2="450" y2="276" stroke="#477C78" stroke-width="1.6"/><polygon points="450.0,276.0 446.7,269.2 453.3,269.2" fill="#477C78"/>
+  <line x1="540" y1="236" x2="730" y2="276" stroke="#477C78" stroke-width="1.6"/><polygon points="730.0,276.0 722.7,277.8 724.1,271.4" fill="#477C78"/>
+  <rect x="50" y="278" width="240" height="54" rx="8" fill="#FFFFFF" stroke="#477C78" stroke-width="1.4"/><text x="170.0" y="300.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#202A35">Union Parishad</text><text x="170.0" y="318.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">Rural Union + Ward  [UDMC]</text>
+  <rect x="330" y="278" width="240" height="54" rx="8" fill="#FFFFFF" stroke="#477C78" stroke-width="1.4"/><text x="450.0" y="300.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#202A35">Pourashava</text><text x="450.0" y="318.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">Municipal Ward  [PDMC]</text>
+  <rect x="610" y="278" width="240" height="54" rx="8" fill="#FFFFFF" stroke="#477C78" stroke-width="1.4"/><text x="730.0" y="300.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#202A35">City Corporation</text><text x="730.0" y="318.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">City Corporation Ward  [CCDMC]</text>
+  <line x1="170" y1="332" x2="400" y2="370" stroke="#477C78" stroke-width="1.6"/><polygon points="400.0,370.0 392.8,372.1 393.9,365.7" fill="#477C78"/>
+  <line x1="450" y1="332" x2="450" y2="370" stroke="#477C78" stroke-width="1.6"/><polygon points="450.0,370.0 446.7,363.2 453.3,363.2" fill="#477C78"/>
+  <line x1="730" y1="332" x2="500" y2="370" stroke="#477C78" stroke-width="1.6"/><polygon points="500.0,370.0 506.1,365.7 507.2,372.1" fill="#477C78"/>
+  <rect x="120" y="372" width="660" height="58" rx="8" fill="#F7F8FA" stroke="#CBD3DC" stroke-width="1.4"/><text x="450.0" y="396.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#202A35">Community Locality (Village / Mahalla / Char / Haor / Hill / Coastal)</text><text x="450.0" y="414.0" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10.8" fill="#5A6572">Stored inside AffectedArea embedded in ReliefRequest and preserved in DistributionRecord</text>
+</svg>

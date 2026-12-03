@@ -1,0 +1,358 @@
+/* ==========================================================================
+   ReliefLink Bangladesh — Academic Technical Report Print Stylesheet (A4)
+   Palette: Dark Graphite #202A35, Muted Teal #477C78, White #FFFFFF,
+   Soft Grey #F7F8FA / #E8EBEF
+   ========================================================================== */
+
+@page {
+    size: A4 portrait;
+    margin: 22mm 18mm 22mm 18mm;
+}
+
+@page :first {
+    margin: 18mm 18mm 18mm 18mm;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    background: #FFFFFF;
+    color: #202A35;
+    font-family: "Inter", "Segoe UI", system-ui, -apple-system, "Noto Sans Bengali", sans-serif;
+    font-size: 10.2pt;
+    line-height: 1.56;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+}
+
+/* Cover Page */
+.cover-page {
+    min-height: 256mm;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    page-break-after: always;
+    break-after: page;
+    border-top: 5px solid #477C78;
+    padding-top: 18mm;
+}
+
+.cover-kicker {
+    font-size: 10pt;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #477C78;
+    margin-bottom: 10px;
+}
+
+.cover-title {
+    font-size: 28pt;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: #202A35;
+    margin: 0 0 8px;
+    line-height: 1.15;
+}
+
+.cover-subtitle {
+    font-size: 14pt;
+    font-weight: 500;
+    color: #4F5B67;
+    margin: 0 0 24px;
+    line-height: 1.38;
+}
+
+.cover-rule {
+    width: 72px;
+    height: 3px;
+    background: #477C78;
+    margin: 0 0 22px;
+}
+
+.cover-meta-card {
+    background: #F7F8FA;
+    border: 1px solid #E8EBEF;
+    border-radius: 8px;
+    padding: 18px 20px;
+    margin-bottom: 18px;
+}
+
+.meta-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0;
+}
+
+.meta-table td {
+    padding: 6px 8px;
+    border-bottom: 1px solid #E8EBEF;
+    vertical-align: top;
+    font-size: 10pt;
+}
+
+.meta-table tr:last-child td {
+    border-bottom: none;
+}
+
+.meta-key {
+    width: 34%;
+    font-weight: 600;
+    color: #4F5B67;
+}
+
+.meta-val {
+    color: #202A35;
+}
+
+.cover-disclaimer {
+    background: #EDF4F2;
+    border: 1px solid #CFE2DD;
+    border-left: 4px solid #477C78;
+    border-radius: 6px;
+    padding: 11px 14px;
+    font-size: 9pt;
+    color: #202A35;
+}
+
+/* Table of Contents */
+.toc-page {
+    page-break-after: always;
+    break-after: page;
+}
+
+.toc-heading {
+    font-size: 18pt;
+    font-weight: 700;
+    color: #202A35;
+    margin: 0 0 14px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #477C78;
+}
+
+.toc-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.toc-item {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding: 6px 2px;
+    border-bottom: 1px dotted #D6DBE2;
+    font-size: 10.2pt;
+}
+
+.toc-item a {
+    color: #202A35;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.toc-pg {
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+    color: #477C78;
+}
+
+/* Chapters & Headings */
+.chapter {
+    page-break-before: always;
+    break-before: page;
+}
+
+.chapter-first {
+    page-break-before: auto;
+    break-before: auto;
+}
+
+h1.chapter-title {
+    font-size: 17.5pt;
+    font-weight: 700;
+    color: #202A35;
+    margin: 0 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid #477C78;
+    break-after: avoid;
+    page-break-after: avoid;
+}
+
+.chapter-num {
+    display: block;
+    font-size: 9pt;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #477C78;
+    margin-bottom: 2px;
+}
+
+h2 {
+    font-size: 12.2pt;
+    font-weight: 600;
+    color: #202A35;
+    margin: 16px 0 6px;
+    break-after: avoid;
+    page-break-after: avoid;
+}
+
+h3 {
+    font-size: 10.6pt;
+    font-weight: 600;
+    color: #36434F;
+    margin: 12px 0 4px;
+    break-after: avoid;
+    page-break-after: avoid;
+}
+
+p {
+    margin: 0 0 8px;
+    text-align: left;
+}
+
+ul, ol {
+    margin: 4px 0 10px;
+    padding-left: 18px;
+}
+
+li {
+    margin-bottom: 3.5px;
+}
+
+code {
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 9pt;
+    background: #F4F6F8;
+    border: 1px solid #E8EBEF;
+    padding: 0 4px;
+    border-radius: 3px;
+    color: #202A35;
+}
+
+pre.code-block {
+    font-family: "Consolas", "Courier New", monospace;
+    font-size: 8.6pt;
+    line-height: 1.45;
+    background: #F7F8FA;
+    border: 1px solid #E2E6EB;
+    border-left: 3px solid #477C78;
+    border-radius: 5px;
+    padding: 10px 12px;
+    margin: 8px 0 12px;
+    white-space: pre-wrap;
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+
+/* Academic Tables */
+.table-caption {
+    font-size: 9.2pt;
+    font-weight: 600;
+    color: #4F5B67;
+    margin: 10px 0 4px;
+    break-after: avoid;
+    page-break-after: avoid;
+}
+
+table.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 0 12px;
+    font-size: 8.9pt;
+    line-height: 1.4;
+}
+
+table.data-table thead {
+    display: table-header-group;
+}
+
+table.data-table tr {
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+
+table.data-table th {
+    background: #F3F6F8;
+    color: #202A35;
+    font-weight: 600;
+    text-align: left;
+    padding: 6px 8px;
+    border-top: 1.5px solid #477C78;
+    border-bottom: 1.5px solid #CBD3DC;
+}
+
+table.data-table td {
+    padding: 4.5px 8px;
+    border-bottom: 1px solid #E8EBEF;
+    vertical-align: top;
+}
+
+table.data-table td.nowrap-cell,
+table.data-table th.nowrap-cell {
+    white-space: nowrap;
+}
+
+table.data-table tbody tr:nth-child(even) td {
+    background: #FAFBFD;
+}
+
+.status-pass {
+    color: #2D6A4F;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+/* Figures & Screenshots */
+figure.report-figure {
+    margin: 9px 0 11px;
+    padding: 8px 10px;
+    background: #FFFFFF;
+    border: 1px solid #E8EBEF;
+    border-radius: 6px;
+    text-align: center;
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+
+figure.report-figure svg,
+figure.report-figure img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+#ch-5 figure.report-figure svg {
+    max-height: 76mm;
+}
+
+figure.report-figure img.screenshot {
+    max-height: 102mm;
+    border: 1px solid #D6DBE2;
+    border-radius: 4px;
+}
+
+figcaption {
+    margin-top: 7px;
+    font-size: 8.9pt;
+    color: #4F5B67;
+    font-weight: 500;
+}
+
+.callout {
+    background: #F7F8FA;
+    border: 1px solid #E8EBEF;
+    border-left: 3px solid #477C78;
+    border-radius: 4px;
+    padding: 9px 12px;
+    margin: 8px 0 12px;
+    font-size: 9.4pt;
+    break-inside: avoid;
+    page-break-inside: avoid;
+}

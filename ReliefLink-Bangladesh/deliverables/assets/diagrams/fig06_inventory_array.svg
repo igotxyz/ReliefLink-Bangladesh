@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="170" viewBox="0 0 900 170">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#477C78"/>
+    </marker>
+    <marker id="arrow-muted" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#5A6572"/>
+    </marker>
+    <marker id="arrow-crit" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#C85D5D"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="900" height="170" fill="#FFFFFF"/>
+  <text x="30" y="30" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#202A35">ReliefInventory: SupplyItem[100] Fixed-Capacity Array (Demo state: size = 12, capacity = 100)</text>
+  <rect x="30" y="48" width="105" height="74" fill="#F1F7F4" stroke="#54866D" stroke-width="1.2"/>
+  <text x="82.5" y="66" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="10.5" fill="#5A6572">idx [0]</text>
+  <text x="82.5" y="86" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11" font-weight="600" fill="#202A35">SUP-001</text>
+  <text x="82.5" y="106" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A6572">Water 2,500L</text>
+  <rect x="135" y="48" width="105" height="74" fill="#F1F7F4" stroke="#54866D" stroke-width="1.2"/>
+  <text x="187.5" y="66" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="10.5" fill="#5A6572">idx [1]</text>
+  <text x="187.5" y="86" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11" font-weight="600" fill="#202A35">SUP-002</text>
+  <text x="187.5" y="106" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A6572">Rice 1,800kg</text>
+  <rect x="240" y="48" width="105" height="74" fill="#F1F7F4" stroke="#54866D" stroke-width="1.2"/>
+  <text x="292.5" y="66" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="10.5" fill="#5A6572">idx [2]</text>
+  <text x="292.5" y="86" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11" font-weight="600" fill="#202A35">SUP-003</text>
+  <text x="292.5" y="106" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A6572">DryFood 650</text>
+  <rect x="345" y="48" width="105" height="74" fill="#FDF4F4" stroke="#C85D5D" stroke-width="1.2"/>
+  <text x="397.5" y="66" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="10.5" fill="#5A6572">idx [3]</text>
+  <text x="397.5" y="86" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11" font-weight="600" fill="#C85D5D">SUP-005</text>
+  <text x="397.5" y="106" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A6572">PurifTab 85</text>
+  <rect x="450" y="48" width="105" height="74" fill="#FDF4F4" stroke="#C85D5D" stroke-width="1.2"/>
+  <text x="502.5" y="66" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="10.5" fill="#5A6572">idx [4]</text>
+  <text x="502.5" y="86" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11" font-weight="600" fill="#C85D5D">SUP-008</text>
+  <text x="502.5" y="106" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A6572">Tarpaulin 35</text>
+  <rect x="555" y="48" width="105" height="74" fill="#FDF4F4" stroke="#C85D5D" stroke-width="1.2"/>
+  <text x="607.5" y="66" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="10.5" fill="#5A6572">idx [5]</text>
+  <text x="607.5" y="86" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11" font-weight="600" fill="#C85D5D">SUP-010</text>
+  <text x="607.5" y="106" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A6572">ShelterKit 18</text>
+  <rect x="660" y="48" width="105" height="74" fill="#F1F7F4" stroke="#54866D" stroke-width="1.2"/>
+  <text x="712.5" y="66" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="10.5" fill="#5A6572">idx [6..11]</text>
+  <text x="712.5" y="86" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11" font-weight="600" fill="#202A35">...</text>
+  <text x="712.5" y="106" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A6572">6 more items</text>
+  <rect x="765" y="48" width="105" height="74" fill="#F7F8FA" stroke="#CBD3DC" stroke-width="1.2"/>
+  <text x="817.5" y="66" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="10.5" fill="#5A6572">idx [12..99]</text>
+  <text x="817.5" y="86" text-anchor="middle" font-family="Consolas, Courier New, monospace" font-size="11" font-weight="600" fill="#5A6572">null</text>
+  <text x="817.5" y="106" text-anchor="middle" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" fill="#5A6572">Free slots (88)</text>
+  <text x="30" y="148" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" fill="#5A6572">Red slots indicate lowStockCheck() alerts (availableQuantity &lt;= minimumStockLevel). Negative stock and duplicate IDs are rejected.</text>
+</svg>
